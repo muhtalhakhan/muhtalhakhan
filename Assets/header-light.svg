@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Muhammad Talha Khan, Lead AI Engineer and AI Architect">
+<style>.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}@media (prefers-reduced-motion:reduce){.p{display:none}}</style>
+<rect x="1" y="1" width="1198" height="318" rx="16" fill="#ffffff" stroke="#d1d9e0" stroke-width="2"/>
+<text class="s" x="60" y="135" font-size="54" font-weight="700" fill="#1f2328">Muhammad Talha Khan</text>
+<text class="s" x="60" y="188" font-size="31" font-weight="600" fill="#c9264a">Lead AI Engineer / AI Architect</text>
+<text class="s" x="60" y="234" font-size="25" fill="#59636e">Agentic systems that actually ship.</text>
+<polygon points="955.0,105.0 1002.6,132.5 1002.6,187.5 955.0,215.0 907.4,187.5 907.4,132.5" fill="none" stroke="#c4ccd4" stroke-width="1.5"/>
+<polygon points="955.0,60.0 1041.6,110.0 1041.6,210.0 955.0,260.0 868.4,210.0 868.4,110.0" fill="none" stroke="#c4ccd4" stroke-width="1.5"/>
+<line x1="955" y1="160" x2="955.0" y2="60.0" stroke="#c4ccd4" stroke-width="1.5"/>
+<circle class="p" r="4" fill="#c9264a"><animateMotion dur="3s" begin="0.0s" repeatCount="indefinite" path="M955 160L955.0 60.0"/></circle>
+<circle cx="955.0" cy="60.0" r="7" fill="#ffffff" stroke="#c9264a" stroke-width="2.5"/>
+<text x="955.0" y="40.0" text-anchor="middle" font-size="17" fill="#59636e" class="m">tools</text>
+<line x1="955" y1="160" x2="1041.6" y2="110.0" stroke="#c4ccd4" stroke-width="1.5"/>
+<circle class="p" r="4" fill="#c9264a"><animateMotion dur="3s" begin="-0.5s" repeatCount="indefinite" path="M955 160L1041.6 110.0"/></circle>
+<circle cx="1041.6" cy="110.0" r="7" fill="#ffffff" stroke="#c9264a" stroke-width="2.5"/>
+<text x="1057.2" y="106.0" text-anchor="start" font-size="17" fill="#59636e" class="m">memory</text>
+<line x1="955" y1="160" x2="1041.6" y2="210.0" stroke="#c4ccd4" stroke-width="1.5"/>
+<circle class="p" r="4" fill="#c9264a"><animateMotion dur="3s" begin="-1.0s" repeatCount="indefinite" path="M955 160L1041.6 210.0"/></circle>
+<circle cx="1041.6" cy="210.0" r="7" fill="#ffffff" stroke="#c9264a" stroke-width="2.5"/>
+<text x="1057.2" y="224.0" text-anchor="start" font-size="17" fill="#59636e" class="m">rag</text>
+<line x1="955" y1="160" x2="955.0" y2="260.0" stroke="#c4ccd4" stroke-width="1.5"/>
+<circle class="p" r="4" fill="#c9264a"><animateMotion dur="3s" begin="-1.5s" repeatCount="indefinite" path="M955 160L955.0 260.0"/></circle>
+<circle cx="955.0" cy="260.0" r="7" fill="#ffffff" stroke="#c9264a" stroke-width="2.5"/>
+<text x="955.0" y="292.0" text-anchor="middle" font-size="17" fill="#59636e" class="m">evals</text>
+<line x1="955" y1="160" x2="868.4" y2="210.0" stroke="#c4ccd4" stroke-width="1.5"/>
+<circle class="p" r="4" fill="#c9264a"><animateMotion dur="3s" begin="-2.0s" repeatCount="indefinite" path="M955 160L868.4 210.0"/></circle>
+<circle cx="868.4" cy="210.0" r="7" fill="#ffffff" stroke="#c9264a" stroke-width="2.5"/>
+<text x="852.8" y="224.0" text-anchor="end" font-size="17" fill="#59636e" class="m">mcp</text>
+<line x1="955" y1="160" x2="868.4" y2="110.0" stroke="#c4ccd4" stroke-width="1.5"/>
+<circle class="p" r="4" fill="#c9264a"><animateMotion dur="3s" begin="-2.5s" repeatCount="indefinite" path="M955 160L868.4 110.0"/></circle>
+<circle cx="868.4" cy="110.0" r="7" fill="#ffffff" stroke="#c9264a" stroke-width="2.5"/>
+<text x="852.8" y="106.0" text-anchor="end" font-size="17" fill="#59636e" class="m">voice</text>
+<circle cx="955" cy="160" r="13" fill="#c9264a"/>
+</svg>
