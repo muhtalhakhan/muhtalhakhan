@@ -71,9 +71,10 @@ right now i'm focused on **multi-tenant agent architectures**: one backbone serv
 i write two newsletters:
 
 - **[Learn with Talha](https://learnwithtalha.substack.com)** on Substack
-- **[AI Bytes](https://linkedin.com/in/muhtalhakhan)** on LinkedIn
+- **[AI Bytes](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7184362155226324992)** on LinkedIn
 
 [![Subscribe on Substack](https://img.shields.io/badge/Subscribe_on_Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://learnwithtalha.substack.com/subscribe)
+[![Subscribe on LinkedIn](https://img.shields.io/badge/Subscribe_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7184362155226324992)
 
 latest from Learn with Talha:
 
