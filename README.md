@@ -68,9 +68,14 @@ right now i'm focused on **multi-tenant agent architectures**: one backbone serv
 
 ## ✍️ latest writing
 
-i write **AI Bytes**, a newsletter on agentic AI and LLMs for builders.
+i write two newsletters:
+
+- **[Learn with Talha](https://learnwithtalha.substack.com)** on Substack
+- **[AI Bytes](https://linkedin.com/in/muhtalhakhan)** on LinkedIn
 
 [![Subscribe on Substack](https://img.shields.io/badge/Subscribe_on_Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://learnwithtalha.substack.com/subscribe)
+
+latest from Learn with Talha:
 
 <!-- BLOG-POST-LIST:START -->
 - [Runnable | Agent Skills: The One File That Makes Your Coding Agent Actually Useful](https://learnwithtalha.substack.com/p/runnable-agent-skills-the-one-file)
