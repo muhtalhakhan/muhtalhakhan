@@ -30,8 +30,9 @@ right now i'm focused on **multi-tenant agent architectures**: one backbone serv
 
 | package | what it does | npm downloads |
 |---|---|---|
-| **[standup-cli](https://github.com/muhtalhakhan/standup-cli)** | writes your daily standup from git commits | [![npm downloads](https://img.shields.io/npm/dt/standup-cli-tool?style=flat-square&label=&color=c9264a)](https://www.npmjs.com/package/standup-cli-tool) |
-| **[bytepet-cli](https://github.com/muhtalhakhan/bytepet-cli)** | a pet that lives in your terminal | [![npm downloads](https://img.shields.io/npm/dt/bytepet-cli?style=flat-square&label=&color=c9264a)](https://www.npmjs.com/package/bytepet-cli) |
+| **[standup-cli](https://github.com/muhtalhakhan/standup-cli)** | writes your daily standup from git commits (also on [PyPI](https://pypi.org/project/standup-cli-tool/)) | [![npm downloads](https://img.shields.io/npm/dt/standup-cli-tool?style=flat-square&label=&color=c9264a)](https://www.npmjs.com/package/standup-cli-tool) |
+| **[bytepet-cli](https://github.com/muhtalhakhan/bytepet-cli)** | a pet that lives in your terminal (also on [PyPI](https://pypi.org/project/bytepet-cli/)) | [![npm downloads](https://img.shields.io/npm/dt/bytepet-cli?style=flat-square&label=&color=c9264a)](https://www.npmjs.com/package/bytepet-cli) |
+| **[fifa-world-cup-cli](https://www.npmjs.com/package/fifa-world-cup-cli)** | live scores, standings and player stats for FIFA World Cup 2026 | [![npm downloads](https://img.shields.io/npm/dt/fifa-world-cup-cli?style=flat-square&label=&color=c9264a)](https://www.npmjs.com/package/fifa-world-cup-cli) |
 | **[0to1-builders](https://github.com/muhtalhakhan/0to1-builders-template)** | scaffolds your first web or mobile app with AI | [![npm downloads](https://img.shields.io/npm/dt/0to1-builders?style=flat-square&label=&color=c9264a)](https://www.npmjs.com/package/0to1-builders) |
 
 ## 🧠 stack
